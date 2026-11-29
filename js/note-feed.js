@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "使っていないサブスク、IDおそうじで見つかります。検索する言葉と、解約のあとにやること【親を守る視点つき】",
+   "url": "https://note.com/a2e_works/n/n0ffb613c6299",
+   "date": "2026-11-29",
+   "thumb": "https://assets.st-note.com/production/uploads/images/342298611/rectangle_large_type_2_e2c1a924d4fc81351bbeb8342ac35d93.jpeg?width=800"
+  },
+  {
    "title": "お詫びメールが止まらない1週間。エポスカードは「年収・キャッシング限度額」、マネックス証券は「本人確認書類の画像」。KARTEは来年1月まで停止のまま",
    "url": "https://note.com/a2e_works/n/na15bac91cc22",
    "date": "2026-11-28",
