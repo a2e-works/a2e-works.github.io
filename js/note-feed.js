@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "Microsoft 365が丸1日止まった日、困ったことと、Thunderbirdでできる備え【メールを手元に残す】",
+   "url": "https://note.com/a2e_works/n/n334188152765",
+   "date": "2026-11-30",
+   "thumb": "https://assets.st-note.com/production/uploads/images/342808887/rectangle_large_type_2_1245cd9a64cc8bf9f7c59822a09139d6.jpeg?width=800"
+  },
+  {
    "title": "使っていないサブスク、IDおそうじで見つかります。検索する言葉と、解約のあとにやること【親を守る視点つき】",
    "url": "https://note.com/a2e_works/n/n0ffb613c6299",
    "date": "2026-11-29",
