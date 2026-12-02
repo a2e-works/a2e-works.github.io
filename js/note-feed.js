@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "年末のデジタル大掃除チェックリスト。ZOZO・日経の漏えいで分かった「使っていない登録」の片づけ方【親を守る視点つき】",
+   "url": "https://note.com/a2e_works/n/n9facc28ba8d3",
+   "date": "2026-12-01",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343273739/rectangle_large_type_2_39525a02e7cad81c30acfcab27689a54.jpeg?width=800"
+  },
+  {
    "title": "Microsoft 365が丸1日止まった日、困ったことと、Thunderbirdでできる備え【メールを手元に残す】",
    "url": "https://note.com/a2e_works/n/n334188152765",
    "date": "2026-11-30",
