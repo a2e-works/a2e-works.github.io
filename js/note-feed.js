@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "「パスワードを忘れた」を押した日が、IDを片づけるチャンス。メールが「合鍵」になっている話【親を守る視点つき】",
+   "url": "https://note.com/a2e_works/n/nd6793d367609",
+   "date": "2026-12-02",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343787743/rectangle_large_type_2_4d8272caf07f6a465dfd5177689381a5.jpeg?width=800"
+  },
+  {
    "title": "年末のデジタル大掃除チェックリスト。ZOZO・日経の漏えいで分かった「使っていない登録」の片づけ方【親を守る視点つき】",
    "url": "https://note.com/a2e_works/n/n9facc28ba8d3",
    "date": "2026-12-01",
