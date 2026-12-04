@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "使い回しのパスワード、今日で終わりにする。「IDおそうじ」で棚卸しして、KeePassXCで1つずつ新しい鍵に",
+   "url": "https://note.com/a2e_works/n/n0cc3c51017e9",
+   "date": "2026-12-03",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344205091/rectangle_large_type_2_c679e3ce88b719dd89d231839494a39b.jpeg?width=800"
+  },
+  {
    "title": "「パスワードを忘れた」を押した日が、IDを片づけるチャンス。メールが「合鍵」になっている話【親を守る視点つき】",
    "url": "https://note.com/a2e_works/n/nd6793d367609",
    "date": "2026-12-02",
