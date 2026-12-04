@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "「漏れたかも」が毎日届く今、何からやればいい？ 5分で調べて、結果別にやることを決める【親を守る視点つき】",
+   "url": "https://note.com/a2e_works/n/na51114149d30",
+   "date": "2026-12-04",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344719054/rectangle_large_type_2_e60bfe6e450e9fd0fe3ecce271c6ff24.jpeg?width=800"
+  },
+  {
    "title": "使い回しのパスワード、今日で終わりにする。「IDおそうじ」で棚卸しして、KeePassXCで1つずつ新しい鍵に",
    "url": "https://note.com/a2e_works/n/n0cc3c51017e9",
    "date": "2026-12-03",
