@@ -7,17 +7,17 @@
    hidden: true を付けた記事は一覧に出しません（まだ見せたくない下書き）。出すときは hidden を消し、date を公開日に直してください。 */
 window.A2E = {
   config: {
-    siteVersion: "1.13",  // サイトの版数。ヘッダーに「v○○」と表示されます。サイトを変えて反映するたびに 0.01 ずつ上げてください（1.08→1.09→1.10…、大きな作り直しは 2.00）
+    siteVersion: "1.14",  // サイトの版数。ヘッダーに「v○○」と表示されます。サイトを変えて反映するたびに 0.01 ずつ上げてください（1.08→1.09→1.10…、大きな作り直しは 2.00）
     demoUrl: "",
     githubUrl: "https://github.com/a2e-works",
     buyUrl: "",   // ココナラ等の販売ページURL。空の間は「販売開始までお待ちください」と表示
     // 製品ごとの設定(data-demo="idosouji" などで使います。空("")の間はボタンが「準備中」になります)
     products: {
       idosouji: {
-        demo: "",   // デモ版。公開日に "https://a2e-works.github.io/id-osouji-demo/" を入れる(このサイトの id-osouji-demo フォルダ)
-        download: "",  // デモ版のzip。公開日に "https://a2e-works.github.io/id-osouji-demo/id-osouji-demo-v1.0.zip" を入れる
+        demo: "https://a2e-works.github.io/id-osouji-demo/",   // デモ版。公開日に "https://a2e-works.github.io/id-osouji-demo/" を入れる(このサイトの id-osouji-demo フォルダ)
+        download: "https://a2e-works.github.io/id-osouji-demo/id-osouji-demo-v1.0.zip",  // デモ版のzip。公開日に "https://a2e-works.github.io/id-osouji-demo/id-osouji-demo-v1.0.zip" を入れる
         guide: "docs/id-osouji-mail-guide.html",  // メールの読み込み手順（id-osouji リポジトリを非公開にしたので、公式サイトの中に置いた）
-        buy: ""     // 製品版の販売ページ(noteの販売記事)のURL。公開日に入れる
+        buy: "https://note.com/a2e_works/n/n3606d84b932e"     // 製品版の販売ページ(noteの販売記事)のURL。公開日に入れる
       }
     }
   },
@@ -29,6 +29,7 @@ window.A2E = {
     { date: "2026-11-07", title: "税務調査で「書類を見せてください」と言われたら?備え方", url: "", tag: "備え", hidden: true }
   ],
   changelog: [
+    { date: "2026-12-05", text: "IDおそうじを公開しました。無料のデモ版はこのサイトで、製品版（v1.0）はnoteで販売しています。" },
     { date: "2026-12-04", text: "メール公式チェッカー v0.8.3を公開しました。自分のGmailから送った返信（件名に相手の会社名が残るもの）を「なりすまし」と判定していたのを直しました。" },
     { date: "2026-11-28", text: "メール公式チェッカー v0.8.2を公開しました。dカードの公式送信元を追加し、公式の送信元から正規に届いた請求・引き落としの案内を「危険」と表示しないようにしました。" },
     { date: "2026-11-21", text: "メール公式チェッカー v0.8.1を公開しました。危ない添付ファイル（Webページ形式、マクロ付き文書、パスワード付きzip、書類に見せかけた名前など）の注意、自分あてメールの見分け、Gmailなどのアドレス単位の信頼済み登録に対応。開いた直後の判定も安定しました。" },
