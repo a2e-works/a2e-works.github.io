@@ -2,6 +2,24 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "メールから、忘れていたIDを見つけて片づける「IDおそうじ」を公開しました。無料デモ版と製品版（v1.0）",
+   "url": "https://note.com/a2e_works/n/na3fade371426",
+   "date": "2026-12-05",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344922132/rectangle_large_type_2_067c080675bb841140243641cbf4fc81.jpeg?width=800"
+  },
+  {
+   "title": "【本日公開】IDおそうじ v1.0｜メールから、忘れていた登録を見つけて最後まで片づける（Windows・Thunderbird / Outlook）",
+   "url": "https://note.com/a2e_works/n/n3606d84b932e",
+   "date": "2026-12-05",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344895372/rectangle_large_type_2_b7a0949a20aa1b89e90e53f1fb0136f5.jpeg?width=800"
+  },
+  {
+   "title": "Yahoo!メールの件名や送信者が外部に送られていた件：対象は「iPhoneのウィジェット」と「9つのアプリ」。やることは？【12/5 漏えいニュース】",
+   "url": "https://note.com/a2e_works/n/n41ed38f82081",
+   "date": "2026-12-05",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344879650/rectangle_large_type_2_5d4824a8875d43cb8dee0dafc26d045d.jpeg?width=800"
+  },
+  {
    "title": "「漏れたかも」が毎日届く今、何からやればいい？ 5分で調べて、結果別にやることを決める【親を守る視点つき】",
    "url": "https://note.com/a2e_works/n/na51114149d30",
    "date": "2026-12-04",
