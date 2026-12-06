@@ -2,13 +2,19 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "「2段階認証の設定を」とQRコードが届いたら、読み取らないで。クイッシングの手口と、メール公式チェッカー v0.9",
+   "url": "https://note.com/a2e_works/n/n8e68bbdb2b60",
+   "date": "2026-12-06",
+   "thumb": "https://assets.st-note.com/production/uploads/images/345387616/rectangle_large_type_2_473035e842bb80b11441122a1d2277e7.jpeg?width=800"
+  },
+  {
    "title": "メールから、忘れていたIDを見つけて片づける「IDおそうじ」を公開しました。無料デモ版と製品版（v1.0）",
    "url": "https://note.com/a2e_works/n/na3fade371426",
    "date": "2026-12-05",
    "thumb": "https://assets.st-note.com/production/uploads/images/344922132/rectangle_large_type_2_067c080675bb841140243641cbf4fc81.jpeg?width=800"
   },
   {
-   "title": "【本日公開】IDおそうじ v1.0｜メールから、忘れていた登録を見つけて最後まで片づける（Windows・Thunderbird / Outlook）",
+   "title": "【リリース】IDおそうじ v1.0｜メールから、忘れていた登録を見つけて最後まで片づける（Windows・Thunderbird / Outlook）",
    "url": "https://note.com/a2e_works/n/n3606d84b932e",
    "date": "2026-12-05",
    "thumb": "https://assets.st-note.com/production/uploads/images/344895372/rectangle_large_type_2_b7a0949a20aa1b89e90e53f1fb0136f5.jpeg?width=800"
