@@ -2,10 +2,16 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "「免許証の様式改定」メールは偽物。名前や所属が本物でも、その場で信じない（アルカディアの漏えいと、対面のニセ警察）",
+   "url": "https://note.com/a2e_works/n/n3ba699316a7e",
+   "date": "2026-12-07",
+   "thumb": "https://assets.st-note.com/production/uploads/images/346293550/rectangle_large_type_2_41ca381aeb9ca1829e277a25c1a33ebb.jpeg?width=800"
+  },
+  {
    "title": "「2段階認証の設定を」とQRコードが届いたら、読み取らないで。クイッシングの手口と、メール公式チェッカー v0.9",
    "url": "https://note.com/a2e_works/n/n8e68bbdb2b60",
    "date": "2026-12-06",
-   "thumb": "https://assets.st-note.com/production/uploads/images/345387616/rectangle_large_type_2_473035e842bb80b11441122a1d2277e7.jpeg?width=800"
+   "thumb": "https://assets.st-note.com/production/uploads/images/346243233/rectangle_large_type_2_f2d4b60cb7a643ce886a8fb291a5a22d.jpeg?width=800"
   },
   {
    "title": "メールから、忘れていたIDを見つけて片づける「IDおそうじ」を公開しました。無料デモ版と製品版（v1.0）",
