@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "帰省の前に、実家の親のスマホとIDを点検する。西武の会員286万人分の漏えいから【親を守る】",
+   "url": "https://note.com/a2e_works/n/n1f091d3ea5f7",
+   "date": "2026-12-08",
+   "thumb": "https://assets.st-note.com/production/uploads/images/346564860/rectangle_large_type_2_9c0e4aa3b92e722e9e199f3efe2be2df.jpeg?width=800"
+  },
+  {
    "title": "「免許証の様式改定」メールは偽物。名前や所属が本物でも、その場で信じない（アルカディアの漏えいと、対面のニセ警察）",
    "url": "https://note.com/a2e_works/n/n3ba699316a7e",
    "date": "2026-12-07",
