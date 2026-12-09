@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "10年以上前の登録や、退会した人の情報まで漏れた。家族が困らない「IDリスト」を4つの欄で1枚に（PAL CLOSET・モンベル・ハンコヤ）【デジタル終活】",
+   "url": "https://note.com/a2e_works/n/n0b5e0cdd844a",
+   "date": "2026-12-09",
+   "thumb": "https://assets.st-note.com/production/uploads/images/347063604/rectangle_large_type_2_e92dca207012721e6dcbf295408a2236.jpeg?width=800"
+  },
+  {
    "title": "帰省の前に、実家の親のスマホとIDを点検する。西武の会員286万人分の漏えいから【親を守る】",
    "url": "https://note.com/a2e_works/n/n1f091d3ea5f7",
    "date": "2026-12-08",
