@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "免許証とマイナンバーカードの『写し』が漏れた（北陸電力送配電・339人分）。自分の本人確認書類を預けた先、全部言えますか",
+   "url": "https://note.com/a2e_works/n/n56f50c39d870",
+   "date": "2026-12-10",
+   "thumb": "https://assets.st-note.com/production/uploads/images/347567134/rectangle_large_type_2_3884cd43660d6327ea283fe4aee26729.jpeg?width=800"
+  },
+  {
    "title": "10年以上前の登録や、退会した人の情報まで漏れた。家族が困らない「IDリスト」を4つの欄で1枚に（PAL CLOSET・モンベル・ハンコヤ）【デジタル終活】",
    "url": "https://note.com/a2e_works/n/n0b5e0cdd844a",
    "date": "2026-12-09",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/nad1591e26bb6",
    "date": "2026-11-18",
    "thumb": "https://assets.st-note.com/production/uploads/images/337657895/rectangle_large_type_2_52c97bca010c92f405100fd7b058fee4.jpeg?width=800"
-  },
-  {
-   "title": "はじめまして、A2E Worksです。面倒な作業を減らす小さなツールを作っています",
-   "url": "https://note.com/a2e_works/n/n34acb3105245",
-   "date": "2026-11-15",
-   "thumb": ""
   }
  ]
 };
