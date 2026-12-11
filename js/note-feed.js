@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "全銀協で約12万4千人分、借り入れ情報と本人確認書類まで。「退会したつもり」をなくす記録と、KeePassXCの5つの設定",
+   "url": "https://note.com/a2e_works/n/ncdfdd23ed67a",
+   "date": "2026-12-11",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348016531/rectangle_large_type_2_d72ba91689dfd8dcec4de41ea6d7d9b3.jpeg?width=800"
+  },
+  {
    "title": "免許証とマイナンバーカードの『写し』が漏れた（北陸電力送配電・339人分）。自分の本人確認書類を預けた先、全部言えますか",
    "url": "https://note.com/a2e_works/n/n56f50c39d870",
    "date": "2026-12-10",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/ncb3ebd481e6f",
    "date": "2026-11-19",
    "thumb": "https://assets.st-note.com/production/uploads/images/337859920/rectangle_large_type_2_ffad464e0725725f3286601347dfb1ac.jpeg?width=800"
-  },
-  {
-   "title": "楽天証券の情報漏えいで考える「パスワードを変えないリスク」と「名寄せ」【マンガ3話】",
-   "url": "https://note.com/a2e_works/n/nad1591e26bb6",
-   "date": "2026-11-18",
-   "thumb": "https://assets.st-note.com/production/uploads/images/337657895/rectangle_large_type_2_52c97bca010c92f405100fd7b058fee4.jpeg?width=800"
   }
  ]
 };
