@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "楽天証券271万件に2000円。テスト環境に本番データ、申請手続きもなかった。自分の登録先を把握する3つの確認",
+   "url": "https://note.com/a2e_works/n/n73f7748a34e4",
+   "date": "2026-12-12",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348520231/rectangle_large_type_2_6964093d51e74ae57b544ce9099bbe64.jpeg?width=800"
+  },
+  {
    "title": "全銀協で約12万4千人分、借り入れ情報と本人確認書類まで。「退会したつもり」をなくす記録と、KeePassXCの5つの設定",
    "url": "https://note.com/a2e_works/n/ncdfdd23ed67a",
    "date": "2026-12-11",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/nf026eb82f811",
    "date": "2026-11-20",
    "thumb": "https://assets.st-note.com/production/uploads/images/338518165/rectangle_large_type_2_90cb2db156dc12066f8c4799eb18ff36.jpeg?width=800"
-  },
-  {
-   "title": "日本の「危ないパスワード」3年分ランキング。強いパスワードの作り方と、しまい方",
-   "url": "https://note.com/a2e_works/n/ncb3ebd481e6f",
-   "date": "2026-11-19",
-   "thumb": "https://assets.st-note.com/production/uploads/images/337859920/rectangle_large_type_2_ffad464e0725725f3286601347dfb1ac.jpeg?width=800"
   }
  ]
 };
