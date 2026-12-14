@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "電帳法で個人事業主が最低限やる3つのこと。令和9年分から青色申告特別控除は最高75万円に",
+   "url": "https://note.com/a2e_works/n/n1c8af0ec9e2b",
+   "date": "2026-12-13",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349119237/rectangle_large_type_2_12f05a361393aab730abfc027ff7d943.jpeg?width=800"
+  },
+  {
    "title": "楽天証券271万件に2000円。テスト環境に本番データ、申請手続きもなかった。自分の登録先を把握する3つの確認",
    "url": "https://note.com/a2e_works/n/n73f7748a34e4",
    "date": "2026-12-12",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n8304c2d63ed6",
    "date": "2026-11-21",
    "thumb": "https://assets.st-note.com/production/uploads/images/338905713/rectangle_large_type_2_15bdceb980b8443459d18b6ef2baaa69.jpeg?width=800"
-  },
-  {
-   "title": "ブラックフライデーは偽メールの季節。偽通販・偽配送の最新手口と、無料のGmail用「リンクロック」拡張機能",
-   "url": "https://note.com/a2e_works/n/nf026eb82f811",
-   "date": "2026-11-20",
-   "thumb": "https://assets.st-note.com/production/uploads/images/338518165/rectangle_large_type_2_90cb2db156dc12066f8c4799eb18ff36.jpeg?width=800"
   }
  ]
 };
