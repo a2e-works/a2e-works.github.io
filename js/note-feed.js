@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "ヨドバシ1043万件・ソースネクスト2252万件。メールとパスワード、今日やる3つの確認",
+   "url": "https://note.com/a2e_works/n/n1f53a33aba25",
+   "date": "2026-12-15",
+   "thumb": "https://assets.st-note.com/production/uploads/images/350097814/rectangle_large_type_2_ea39600bfa8da1ea52a6c53f2600017f.jpeg?width=800"
+  },
+  {
    "title": "領収書PDFが探せない個人事業主へ。ファイル名3項目で年末年始に片づく電帳法の整理",
    "url": "https://note.com/a2e_works/n/n796ff27e37e9",
    "date": "2026-12-14",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n4d9413c4d781",
    "date": "2026-11-23",
    "thumb": "https://assets.st-note.com/production/uploads/images/339717345/rectangle_large_type_2_09a2933218f3a03f77e102b3ba63192d.jpeg?width=800"
-  },
-  {
-   "title": "Gmailで他社のメールが受け取れなくなった今こそ。無料のメールソフト「Thunderbird」で、メールを1か所にまとめよう",
-   "url": "https://note.com/a2e_works/n/nd0939a7d213c",
-   "date": "2026-11-22",
-   "thumb": "https://assets.st-note.com/production/uploads/images/339280776/rectangle_large_type_2_ad17316b5d8934b24b9922870624902f.jpeg?width=800"
   }
  ]
 };
