@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "電帳法で消してはいけないデータ5か所。税務調査で「すぐ出せる」個人事業主の備え",
+   "url": "https://note.com/a2e_works/n/nb00da1f73e97",
+   "date": "2026-12-16",
+   "thumb": "https://assets.st-note.com/production/uploads/images/350607830/rectangle_large_type_2_812a14443f50d66c419f792b82224b52.jpeg?width=800"
+  },
+  {
    "title": "ヨドバシ1043万件・ソースネクスト2252万件。メールとパスワード、今日やる3つの確認",
    "url": "https://note.com/a2e_works/n/n1f53a33aba25",
    "date": "2026-12-15",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/nb63ec3aa9a54",
    "date": "2026-11-24",
    "thumb": "https://assets.st-note.com/production/uploads/images/340126201/rectangle_large_type_2_d8e156f8f396681d02643c75d7acfdf1.jpeg?width=800"
-  },
-  {
-   "title": "パスワードだけでは守れない時代に。「多要素認証」と「パスキー」の違いと、今日からできる設定のしかた",
-   "url": "https://note.com/a2e_works/n/n4d9413c4d781",
-   "date": "2026-11-23",
-   "thumb": "https://assets.st-note.com/production/uploads/images/339717345/rectangle_large_type_2_09a2933218f3a03f77e102b3ba63192d.jpeg?width=800"
   }
  ]
 };
