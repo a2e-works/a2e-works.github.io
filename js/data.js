@@ -7,12 +7,17 @@
    hidden: true を付けた記事は一覧に出しません（まだ見せたくない下書き）。出すときは hidden を消し、date を公開日に直してください。 */
 window.A2E = {
   config: {
-    siteVersion: "1.15",  // サイトの版数。ヘッダーに「v○○」と表示されます。サイトを変えて反映するたびに 0.01 ずつ上げてください（1.08→1.09→1.10…、大きな作り直しは 2.00）
+    siteVersion: "1.16",  // サイトの版数。ヘッダーに「v○○」と表示されます。サイトを変えて反映するたびに 0.01 ずつ上げてください（1.08→1.09→1.10…、大きな作り直しは 2.00）
     demoUrl: "",
     githubUrl: "https://github.com/a2e-works",
     buyUrl: "",   // ココナラ等の販売ページURL。空の間は「販売開始までお待ちください」と表示
     // 製品ごとの設定(data-demo="idosouji" などで使います。空("")の間はボタンが「準備中」になります)
     products: {
+      dencho: {
+        demo: "https://a2e-works.github.io/dencho_DIY/",   // 無料デモ(体験版)。a2e-works/dencho_DIY の GitHub Pages
+        download: "https://github.com/a2e-works/dencho_DIY/releases/latest",  // オフライン版(zip)の配布ページ(GitHub Releases の最新版)
+        buy: ""     // 正式版の販売ページ(noteの販売記事)のURL。販売開始日に入れる。空の間は「販売開始までお待ちください」と表示
+      },
       idosouji: {
         demo: "https://a2e-works.github.io/id-osouji-demo/",   // デモ版。公開日に "https://a2e-works.github.io/id-osouji-demo/" を入れる(このサイトの id-osouji-demo フォルダ)
         download: "https://a2e-works.github.io/id-osouji-demo/id-osouji-demo-v1.0.zip",  // デモ版のzip。公開日に "https://a2e-works.github.io/id-osouji-demo/id-osouji-demo-v1.0.zip" を入れる
@@ -29,6 +34,7 @@ window.A2E = {
     { date: "2026-11-07", title: "税務調査で「書類を見せてください」と言われたら?備え方", url: "", tag: "備え", hidden: true }
   ],
   changelog: [
+    { date: "2026-12-18", text: "電帳DIYの無料デモ（体験版）を公開しました。サンプル書類は何度でも、ご自身の書類は10件まで、ブラウザですぐ試せます。書類は外部に送信されません。正式版はnoteとココナラで販売準備中です。" },
     { date: "2026-12-05", text: "メール公式チェッカー v0.9.0を公開しました。メールのQRコードをスマホで読み取らせて偽のログイン画面に誘う手口に備えて、注意・危険のメールとQRコードで認証させる内容のメールでは、本文の画像をぼかして隠すようにしました。" },
     { date: "2026-12-05", text: "IDおそうじを公開しました。無料のデモ版はこのサイトで、製品版（v1.0）はnoteで販売しています。" },
     { date: "2026-12-04", text: "メール公式チェッカー v0.8.3を公開しました。自分のGmailから送った返信（件名に相手の会社名が残るもの）を「なりすまし」と判定していたのを直しました。" },

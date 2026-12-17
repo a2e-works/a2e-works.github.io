@@ -1,22 +1,87 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>電帳DIY|A2E Works</title><link rel="icon" href="images/favicon.png"><meta name="description" content="電子取引データのファイル名・フォルダ整理を、ブラウザだけで。書類は外部に送信されません。">
+<title>電帳DIY|A2E Works</title><link rel="icon" href="images/favicon.png"><meta name="description" content="領収書・請求書・明細のPDFに「日付_取引先_金額円_書類の種類」の名前を付けて年月フォルダへ。検索画面と一覧CSVまで、ブラウザだけで。書類は外部に送信されません。無料デモあり。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
 <header class="site"><div class="wrap"><a class="brand" href="index.html"><img src="images/brand.png" alt="A2E WORKS"></a><nav><a href="index.html">トップ</a><a href="tools.html" aria-current="page">ツール</a><a href="articles.html">記事</a><a href="changelog.html">更新履歴</a></nav></div></header><div class="stripe"></div>
 <main><div class="wrap">
 <span class="stamp">DENCHO DIY</span><h1><mark>電帳DIY</mark></h1>
-<p class="lead">領収書・請求書・明細のPDFを読み込み、<strong>日付_取引先_金額円_書類の種類</strong>の名前を付けて、年月フォルダに仕分けるブラウザアプリです。</p>
-<div class="btns"><a class="btn sub" data-buy href="#">購入する</a></div>
+<p class="lead">税務調査で「この取引の書類を見せてください」と言われても、すぐ出せる。<br>領収書・請求書・明細のPDFを読み込み、<strong>日付_取引先_金額円_書類の種類</strong>の名前を付けて、年月フォルダに仕分けるブラウザアプリです。</p>
+<div class="btns"><a class="btn" data-demo="dencho" href="#" target="_blank" rel="noopener">無料デモを試す</a><a class="btn sub" data-dl="dencho" href="#" target="_blank" rel="noopener">オフライン版(zip)</a><a class="btn sub" data-buy="dencho" href="#">正式版を購入する</a></div>
+<p class="note">無料デモは、インストール不要・登録不要で、ブラウザですぐ試せます。サンプル書類は何度でも、ご自身の書類は10件まで読み取れます。</p>
+
+<h2>こんな方に</h2>
+<ul>
+<li>会計ソフトに取り込んだ書類のPDFが、<code>scan_001.pdf</code>、<code>領収書(2).pdf</code>、<code>ダウンロード.pdf</code>……と、名前がバラバラのままパソコンにたまっている方</li>
+<li>今年、開業・副業を始めて、電子帳簿保存法で「電子で受け取った書類は電子のまま保存」と言われても、何から始めればいいか分からない方</li>
+<li>書類をクラウドに上げたくない、毎月の利用料も払いたくない方</li>
+</ul>
+
+<h2>電帳DIYの3つのポイント</h2>
+<div class="grid">
+<div class="card"><h3>① 名前とフォルダを自動でそろえる</h3><p>読み取った日付・取引先・金額から、<code>20260930_サンプル商店_1980円_レシート.jpg</code>のような名前を付けて、年月のフォルダへ。元のファイルは変更せず、新しい名前のコピーを書き出します(正式版)。</p></div>
+<div class="card"><h3>② 「見せてください」に、すぐ出せる</h3><p>日付・金額・取引先で探せる検索画面「電帳ダッシュボード」を、保存先のフォルダに自動で作ります。提出用の一覧CSV、訂正・削除の履歴、事務処理規程のひな形も出力できます(正式版)。</p></div>
+<div class="card"><h3>③ 書類は外に出ない</h3><p>読み取りも整理も検索も、すべてあなたのパソコンの中。読み取り用の部品をアプリに同梱しているので、書類の読み込みから整理・検索まで、電帳DIYは外部と通信しません。ネットを切っても動きます。</p></div>
+</div>
+<p>アカウント登録・ログインは不要。会計ソフトがなくても、手元のフォルダのまま整理できます。正式版は<strong>買い切り</strong>で、毎月の利用料はかかりません。</p>
+
+<h2 id="video">動画で見る</h2>
+<p>実際の画面で操作する様子です(音が出ます)。動画はYouTubeから再生するため、このページの動画を再生すると、ブラウザがYouTubeと通信します。電帳DIY本体の通信ではありません。</p>
+<div class="video">
+<figure><figcaption>2分で分かる使い方(約2分)</figcaption><iframe src="https://www.youtube-nocookie.com/embed/H0ONJ0xd4dk?rel=0" title="電帳DIY 2分で分かる使い方" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
+</div>
+
+<h2>使い方(3ステップ)</h2>
+<ol class="steps">
+<li><b>書類を選ぶ</b>PDFや画像を選ぶと、文字を読み取って、日付・取引先・金額・書類の種類の候補を出します。</li>
+<li><b>確認して確定</b>読み取りは間違えることがあるため、書類の画像(拡大できます)と見比べて、確認・修正してから登録します。直した内容は覚えて、次から自動で当てはめます。</li>
+<li><b>整理して、探す</b>名前を付けて年月フォルダへ保存し、台帳(一覧)に記録。「電帳ダッシュボード」で、日付・金額・取引先から探せます。</li>
+</ol>
+
 <h2>できること</h2>
 <div class="grid">
-<div class="card"><h3>読み込み</h3><p>PDFや画像を選ぶと、文字を読み取って日付・取引先・金額の候補を出します。</p></div>
-<div class="card"><h3>確認して確定</h3><p>読み取りは間違えることがあるため、必ず画面で確認・修正してから確定します。</p></div>
+<div class="card"><h3>読み込み</h3><p>PDFや画像を選ぶと、文字を読み取って日付・取引先・金額の候補を出します。過去にためたファイルも、フォルダごとまとめて整理できます(正式版)。</p></div>
+<div class="card"><h3>確認して確定</h3><p>読み取りは間違えることがあるため、必ず画面で確認・修正してから確定します。直した取引先名などは覚えて、次から自動で当てはめます。</p></div>
 <div class="card"><h3>名前とフォルダ</h3><p>決まったルールで名前を付け、年月のフォルダに保存。台帳(一覧)も作れます。</p></div>
-<div class="card"><h3>作業の記録</h3><p>名前の変更などの操作を記録。外部での変更に気づくための警告も出ます。</p></div>
-<div class="card"><h3>取得予定のお知らせ</h3><p>毎月の書類取得日を通知。カレンダー(.ics)にも書き出せます。</p></div>
-<div class="card"><h3>規程のひな形</h3><p>「訂正・削除の防止に関する事務処理規程」の作成を補助します(正式版)。</p></div></div>
+<div class="card"><h3>電帳ダッシュボード</h3><p>日付・金額・取引先で探せる検索画面を、フォルダに自動で作成。提出用の一覧CSVも出せます(正式版)。</p></div>
+<div class="card"><h3>作業の記録</h3><p>処理した書類を作業ログに記録。ツールの外でファイルを移動・削除・更新した場合は、フォルダと台帳を照合して警告します(正式版)。</p></div>
+<div class="card"><h3>取得予定のお知らせ</h3><p>Amazon・楽天・カード・銀行などの明細を取る日を通知。カレンダー(.ics)に書き出すと、電帳DIYを開いていないときもお知らせが届きます。</p></div>
+<div class="card"><h3>規程のひな形</h3><p>「訂正・削除の防止に関する事務処理規程」の作成を補助します(正式版)。</p></div>
+<div class="card"><h3>対応している書式の一覧</h3><p>実際の書類で読み取りを確かめた書式と、まだ確かめていない書式を、アプリの中で確認できます。</p></div>
+</div>
+
 <h2>安心のしくみ</h2>
-<p>書類のデータは、あなたのパソコンの外に出ません。読み取り用の部品はアプリに同梱しているため、電帳DIYが外部と通信することはありません。更新版は、ご自身でダウンロードして入れ替えます。</p>
+<div class="grid">
+<div class="card"><h3>書類は外に送らない</h3><p>書類のデータは、あなたのパソコンの外に出ません。サーバーへのアップロードも、作者(A2E Works)への送信もありません。</p></div>
+<div class="card"><h3>通信しない</h3><p>読み取り用の部品(文字認識・日本語の辞書・PDF表示)は、アプリに同梱しています。書類の読み込みから整理・検索まで、電帳DIYが外部と通信することはありません。ネットを切った状態でも動くので、ご自身で確かめられます。</p></div>
+<div class="card"><h3>元のファイルはそのまま</h3><p>元のファイルは変更・削除しません。正式版は、あなたが選んだフォルダに、新しい名前のコピーを書き出します。</p></div>
+<div class="card"><h3>銀行・カードにつながない</h3><p>銀行やカード会社への接続、ID・パスワードの入力は一切ありません。ご自身でダウンロードした書類を読み込むだけです。</p></div>
+</div>
+<h3>通信が起きるのは、次の場合だけです</h3>
+<ul>
+<li><b>無料デモ(Web版)のページを開くとき</b>:アプリ本体と部品を、GitHub Pages(a2e-works.github.io)から受け取ります。ふつうのWebページを開くのと同じ通信で、書類は含まれません。開いたあとは、ネットを切っても動きます。オフライン版(zip)や正式版を手元で開く場合は、この通信もありません。</li>
+<li><b>国税庁などのリンクを押したとき</b>:「外部のサイトを開きます」と確認が出て、「開く」を選んだときだけ、ブラウザがそのサイトを開きます。</li>
+<li><b>保存先に、Googleドライブ・OneDriveなどの同期フォルダを選んだとき</b>:クラウドへの同期は、パソコンに入れた同期アプリ(Googleドライブ for desktop・OneDriveなど)が行います。電帳DIYが送信するわけではありません。</li>
+</ul>
+<p>報告用の文面や、正式版の対応依頼用ファイルも、電帳DIYからは送信しません。送るかどうかはご自身で決め、ご自身でコピー・添付して送っていただきます。</p>
+<div class="video one"><figure><figcaption>通信しないことの確かめ方(約1分)</figcaption><iframe src="https://www.youtube-nocookie.com/embed/pPyJCac_FlE?rel=0" title="電帳DIY 通信しないことの確かめ方" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure></div>
+<p>更新版は、ご自身でダウンロードして入れ替えます。台帳などの記録は、お使いのブラウザの中(正式版は保存先のフォルダにも)に保存されます。暗号化はされないため、共用のパソコンでは使わないでください。バックアップは、保存先のフォルダごと、ご自身でお取りください。</p>
+
+<h2>デモ版と正式版</h2>
+<table>
+<tr><th>デモ版(無料)</th><td>読み取り・確認画面・整理プランを体験できます。サンプル書類は何度でも、ご自身の書類は10件まで。フォルダへの保存・書き出しはできません(新しい名前・年月フォルダ・電帳ダッシュボードはプレビュー、一覧CSVは見本のみ)。<br><a class="btn sub" data-demo="dencho" href="#" target="_blank" rel="noopener" style="margin-top:12px">無料デモを試す</a></td></tr>
+<tr><th>正式版</th><td>件数の制限なし/保存先フォルダの設定/過去ファイルの一括整理(フォルダ選択・複数ファイル選択)/新しい名前・年月フォルダでの書き出し(元のファイルは残す)/電帳ダッシュボードの自動作成・更新/名前の変更前後の一覧CSV・台帳CSV・検索結果の一覧CSV/事務処理規程のひな形</td></tr>
+</table>
+
+<h2>価格と販売</h2>
+<table><tr><th>note(アプリ本体)</th><td>リリース記念 2,000円(通常 3,000円・買い切り)<br>購入から3か月は、更新版を無料でお届けします(今期は2027年1月末・2月末の予定)</td></tr>
+<tr><th>ココナラ(サポート付き)</th><td>リリース記念 3,000円(通常 4,000円・操作サポート2回付き)</td></tr>
+<tr><th>販売開始</th><td>準備中です(販売ページの準備ができ次第、ここと<a href="https://note.com/a2e_works" target="_blank" rel="noopener">note</a>でお知らせします)。無料デモは公開中です。</td></tr>
+<tr><th>動作環境</th><td>パソコン(Windows)のEdge / Chrome を想定しています。登録・整理・検索は、パソコンで行います。<br>スマホ・タブレットは、<strong>レシートなど書類の撮影にだけ</strong>使います。スマホの記録はパソコンと共有されないため、スマホでは登録や検索はできません。撮影した写真は、メール・LINE・Googleドライブなどでパソコンへ送って取り込んでください。</td></tr>
+<tr><th>対象の書類</th><td>メールやWebサイトで受け取った、電子データの領収書・請求書・明細などです。紙の書類を撮影・スキャンした画像は「スキャナ保存」という別の制度の対象で、電帳DIYはその要件を満たすものではありません(撮影した書類の名前を整える補助としてはお使いいただけます)。</td></tr></table>
+
+<h2>75万円の青色申告特別控除について</h2>
+<p>令和9年分から、青色申告特別控除の最高額が75万円になります。ただし、75万円の控除を受けるには、複式簿記とe-Taxでの申告に加えて、会計ソフトなどによる「優良な電子帳簿」の保存、または「デジタルシームレス保存」が必要です。<strong>電帳DIYを使うだけで、75万円の控除が受けられるようになるものではありません。</strong>電帳DIYは、領収書・請求書などの電子データの名前づけ、フォルダ分け、台帳づくりを助けるツールです。詳しくは国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf" target="_blank" rel="noopener">リーフレット(PDF)</a>をご確認ください。</p>
+
 <h2>国税庁の資料</h2>
 <p>副業を始めた方が、「自分は対象か」「基準はどこか」「何をしておけば、税務調査のときに困らないか」を確かめるための、国税庁の資料です。制度は改正されることがあるため、最新の内容は各ページでご確認ください。</p>
 <!--NTA_LINKS:html-->
@@ -29,13 +94,9 @@
       <li><a href="https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/4-3.htm" target="_blank" rel="noopener">電子帳簿保存法一問一答(Q&amp;A)</a><span class="nta-use"> ― 細かい疑問を調べる(【電子取引関係】の項目)</span></li>
     </ul>
 <!--/NTA_LINKS-->
-<h2>75万円の青色申告特別控除について</h2>
-<p>令和9年分から、青色申告特別控除の最高額が75万円になります。ただし、75万円の控除を受けるには、複式簿記とe-Taxでの申告に加えて、会計ソフトなどによる「優良な電子帳簿」の保存、または「デジタルシームレス保存」が必要です。<strong>電帳DIYを使うだけで、75万円の控除が受けられるようになるものではありません。</strong>電帳DIYは、領収書・請求書などの電子データの名前づけ、フォルダ分け、台帳づくりを助けるツールです。詳しくは国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/0026007-003_02.pdf" target="_blank" rel="noopener">リーフレット(PDF)</a>をご確認ください。</p>
-<h2>価格と販売</h2>
-<table><tr><th>note(アプリ本体)</th><td>リリース記念 2,000円(通常 3,000円・買い切り)<br>購入から3か月は、更新版を無料でお届けします(今期は2027年1月末・2月末の予定)</td></tr>
-<tr><th>ココナラ(サポート付き)</th><td>リリース記念 3,000円(通常 4,000円・操作サポート2回付き)</td></tr>
-<tr><th>販売開始</th><td>準備中です(販売ページの準備ができ次第、ここでお知らせします)</td></tr>
-<tr><th>動作環境</th><td>パソコン(Windows)のEdge / Chrome を想定しています。スマホ・タブレットでは使えません(レシートは、スマホで撮影して、パソコンに送って取り込めます)。</td></tr></table>
+
+<h2>感想・読めない書式のお知らせ</h2>
+<p>「この明細が読めなかった」「ここが分かりにくい」など、デモを使った感想をお待ちしています(<a href="https://note.com/a2e_works" target="_blank" rel="noopener">A2E Worksのnote</a>の記事へのコメントで受け付けます)。デモの「報告する(任意)」を押すと、報告用の文面を作れます。文面は画面に作るだけで、自動では送信されません。内容を確かめてからコピーして、noteのコメントやココナラのメッセージに貼り付けてください。いただいた内容は、読み取れる書式を増やすための参考にします。</p>
 <p class="note" style="margin-top:20px">本ツールは、電子帳簿保存法への対応を補助するものです。税務調査への対応を保証するものではありません。税務上の判断は、税理士または税務署にご確認ください。</p>
 </div></main>
 <div class="stripe"></div><footer class="site"><div class="wrap">
