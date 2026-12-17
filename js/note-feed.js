@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "【無料デモ】ためた領収書PDFをきれいに整理。クラウドに上げずに、ブラウザだけで動く「電帳DIY」体験版を公開しました",
+   "url": "https://note.com/a2e_works/n/ncc12e156754b",
+   "date": "2026-12-17",
+   "thumb": "https://assets.st-note.com/production/uploads/images/351242931/rectangle_large_type_2_f8bba0f7f57ebdd85f32f11dca258da2.png?width=800"
+  },
+  {
    "title": "Amazon・楽天の領収書、保存できてる？ファイル名3項目で探せる電帳法の整理",
    "url": "https://note.com/a2e_works/n/n53d362562cc9",
    "date": "2026-12-17",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/ne10ae77a030b",
    "date": "2026-11-26",
    "thumb": "https://assets.st-note.com/production/uploads/images/341036264/rectangle_large_type_2_2327df136b43e00efb643919f9e77803.jpeg?width=800"
-  },
-  {
-   "title": "京王グループの漏えいはランサムウェア。KADOKAWA・アサヒ・アスクルに続く「会社が止まる攻撃」で、本人確認書類まで漏れたら何をする？",
-   "url": "https://note.com/a2e_works/n/nef783ac6d95a",
-   "date": "2026-11-25",
-   "thumb": "https://assets.st-note.com/production/uploads/images/340276164/rectangle_large_type_2_a94f97f09a908777445e686f96bea24b.jpeg?width=800"
   }
  ]
 };
