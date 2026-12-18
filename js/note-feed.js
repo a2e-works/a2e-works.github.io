@@ -2,7 +2,7 @@
 window.A2E_NOTE = {
  "items": [
   {
-   "title": "【無料デモ】ためた領収書PDFをきれいに整理。クラウドに上げずに、ブラウザだけで動く「電帳DIY」体験版を公開しました",
+   "title": "【個人事業主】ためた領収書PDFをきれいに整理。クラウドに上げずに、ブラウザだけで動く「電帳DIY」体験版を公開しました",
    "url": "https://note.com/a2e_works/n/ncc12e156754b",
    "date": "2026-12-17",
    "thumb": "https://assets.st-note.com/production/uploads/images/351242931/rectangle_large_type_2_f8bba0f7f57ebdd85f32f11dca258da2.png?width=800"
