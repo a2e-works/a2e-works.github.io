@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "三井住友アプリ不正出金、限度額999万円に。今日やる3つの確認",
+   "url": "https://note.com/a2e_works/n/n375a05417765",
+   "date": "2026-12-19",
+   "thumb": "https://assets.st-note.com/production/uploads/images/352145718/rectangle_large_type_2_3123148b67588624511199085171a593.jpeg?width=800"
+  },
+  {
    "title": "年内にダウンロードしておく明細5つ。確定申告の前に、個人事業主が12月にやる領収書の準備",
    "url": "https://note.com/a2e_works/n/n2af8d966dc3f",
    "date": "2026-12-18",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n0ffb613c6299",
    "date": "2026-11-29",
    "thumb": "https://assets.st-note.com/production/uploads/images/342298611/rectangle_large_type_2_e2c1a924d4fc81351bbeb8342ac35d93.jpeg?width=800"
-  },
-  {
-   "title": "お詫びメールが止まらない1週間。エポスカードは「年収・キャッシング限度額」、マネックス証券は「本人確認書類の画像」。KARTEは来年1月まで停止のまま",
-   "url": "https://note.com/a2e_works/n/na15bac91cc22",
-   "date": "2026-11-28",
-   "thumb": "https://assets.st-note.com/production/uploads/images/341795252/rectangle_large_type_2_56050bd517de613e8d661dec77f6b41c.jpeg?width=800"
   }
  ]
 };
