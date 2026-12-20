@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "レシートの山、仕訳前に3つに分ける。個人事業主の年末整理と電帳法",
+   "url": "https://note.com/a2e_works/n/n0b72fc42990b",
+   "date": "2026-12-20",
+   "thumb": "https://assets.st-note.com/production/uploads/images/352699500/rectangle_large_type_2_66010024923c0f642818d9c590385d3c.jpeg?width=800"
+  },
+  {
    "title": "三井住友アプリ不正出金、限度額999万円に。今日やる3つの確認",
    "url": "https://note.com/a2e_works/n/n375a05417765",
    "date": "2026-12-19",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n334188152765",
    "date": "2026-11-30",
    "thumb": "https://assets.st-note.com/production/uploads/images/342808887/rectangle_large_type_2_1245cd9a64cc8bf9f7c59822a09139d6.jpeg?width=800"
-  },
-  {
-   "title": "使っていないサブスク、IDおそうじで見つかります。検索する言葉と、解約のあとにやること【親を守る視点つき】",
-   "url": "https://note.com/a2e_works/n/n0ffb613c6299",
-   "date": "2026-11-29",
-   "thumb": "https://assets.st-note.com/production/uploads/images/342298611/rectangle_large_type_2_e2c1a924d4fc81351bbeb8342ac35d93.jpeg?width=800"
   }
  ]
 };
