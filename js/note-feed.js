@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "年末にそろえる3点 ― 証憑の原本は手元にありますか(事務処理規程・探せる形・1件テスト)",
+   "url": "https://note.com/a2e_works/n/nf616a80f11d1",
+   "date": "2026-12-21",
+   "thumb": "https://assets.st-note.com/production/uploads/images/353354121/rectangle_large_type_2_abcd081376db70e4736b21a0b77b30f3.png?width=800"
+  },
+  {
    "title": "レシートの山、仕訳前に3つに分ける。個人事業主の年末整理と電帳法",
    "url": "https://note.com/a2e_works/n/n0b72fc42990b",
    "date": "2026-12-20",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n9facc28ba8d3",
    "date": "2026-12-01",
    "thumb": "https://assets.st-note.com/production/uploads/images/343273739/rectangle_large_type_2_39525a02e7cad81c30acfcab27689a54.jpeg?width=800"
-  },
-  {
-   "title": "Microsoft 365が丸1日止まった日、困ったことと、Thunderbirdでできる備え【メールを手元に残す】",
-   "url": "https://note.com/a2e_works/n/n334188152765",
-   "date": "2026-11-30",
-   "thumb": "https://assets.st-note.com/production/uploads/images/342808887/rectangle_large_type_2_1245cd9a64cc8bf9f7c59822a09139d6.jpeg?width=800"
   }
  ]
 };
