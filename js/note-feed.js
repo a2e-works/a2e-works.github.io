@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "暗証番号850件、最大約377万件が漏えいの可能性。三井住友信託の件で年内にやっておく3つ",
+   "url": "https://note.com/a2e_works/n/nbef6b60d8df2",
+   "date": "2026-12-22",
+   "thumb": "https://assets.st-note.com/production/uploads/images/353789139/rectangle_large_type_2_7716c92da8d85da582ab0d84d019f753.jpeg?width=800"
+  },
+  {
    "title": "年末にそろえる3点 ― 証憑の原本は手元にありますか(事務処理規程・探せる形・1件テスト)",
    "url": "https://note.com/a2e_works/n/nf616a80f11d1",
    "date": "2026-12-21",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/nd6793d367609",
    "date": "2026-12-02",
    "thumb": "https://assets.st-note.com/production/uploads/images/343787743/rectangle_large_type_2_4d8272caf07f6a465dfd5177689381a5.jpeg?width=800"
-  },
-  {
-   "title": "年末のデジタル大掃除チェックリスト。ZOZO・日経の漏えいで分かった「使っていない登録」の片づけ方【親を守る視点つき】",
-   "url": "https://note.com/a2e_works/n/n9facc28ba8d3",
-   "date": "2026-12-01",
-   "thumb": "https://assets.st-note.com/production/uploads/images/343273739/rectangle_large_type_2_39525a02e7cad81c30acfcab27689a54.jpeg?width=800"
   }
  ]
 };
