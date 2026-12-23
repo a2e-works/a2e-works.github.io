@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "実家で親と一緒にやる7つ。親の判断に頼らない詐欺対策と、印刷用チェックシート",
+   "url": "https://note.com/a2e_works/n/n3af0245b9fb1",
+   "date": "2026-12-23",
+   "thumb": "https://assets.st-note.com/production/uploads/images/354288558/rectangle_large_type_2_01c31d2832dcf497ebb998c9648b6c33.jpeg?width=800"
+  },
+  {
    "title": "暗証番号850件、最大約377万件が漏えいの可能性。三井住友信託の件で年内にやっておく3つ",
    "url": "https://note.com/a2e_works/n/nbef6b60d8df2",
    "date": "2026-12-22",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n0cc3c51017e9",
    "date": "2026-12-03",
    "thumb": "https://assets.st-note.com/production/uploads/images/344205091/rectangle_large_type_2_c679e3ce88b719dd89d231839494a39b.jpeg?width=800"
-  },
-  {
-   "title": "「パスワードを忘れた」を押した日が、IDを片づけるチャンス。メールが「合鍵」になっている話【親を守る視点つき】",
-   "url": "https://note.com/a2e_works/n/nd6793d367609",
-   "date": "2026-12-02",
-   "thumb": "https://assets.st-note.com/production/uploads/images/343787743/rectangle_large_type_2_4d8272caf07f6a465dfd5177689381a5.jpeg?width=800"
   }
  ]
 };
