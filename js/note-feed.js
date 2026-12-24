@@ -5,7 +5,7 @@ window.A2E_NOTE = {
    "title": "実家で親と一緒にやる7つ。親の判断に頼らない詐欺対策と、印刷用チェックシート",
    "url": "https://note.com/a2e_works/n/n3af0245b9fb1",
    "date": "2026-12-23",
-   "thumb": "https://assets.st-note.com/production/uploads/images/354288558/rectangle_large_type_2_01c31d2832dcf497ebb998c9648b6c33.jpeg?width=800"
+   "thumb": "https://assets.st-note.com/production/uploads/images/354704754/rectangle_large_type_2_e033941073b754abdd138ab9f3478be2.png?width=800"
   },
   {
    "title": "暗証番号850件、最大約377万件が漏えいの可能性。三井住友信託の件で年内にやっておく3つ",
