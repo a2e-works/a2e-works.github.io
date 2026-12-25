@@ -7,7 +7,7 @@
    hidden: true を付けた記事は一覧に出しません（まだ見せたくない下書き）。出すときは hidden を消し、date を公開日に直してください。 */
 window.A2E = {
   config: {
-    siteVersion: "1.18",  // サイトの版数。ヘッダーに「v○○」と表示されます。サイトを変えて反映するたびに 0.01 ずつ上げてください（1.08→1.09→1.10…、大きな作り直しは 2.00）
+    siteVersion: "1.20",  // サイトの版数。ヘッダーに「v○○」と表示されます。サイトを変えて反映するたびに 0.01 ずつ上げてください（1.08→1.09→1.10…、大きな作り直しは 2.00）
     demoUrl: "",
     githubUrl: "https://github.com/a2e-works",
     buyUrl: "",   // ココナラ等の販売ページURL。空の間は「販売開始までお待ちください」と表示
@@ -16,7 +16,7 @@ window.A2E = {
       dencho: {
         demo: "https://a2e-works.github.io/dencho_DIY/",   // 無料デモ(体験版)。a2e-works/dencho_DIY の GitHub Pages
         download: "https://github.com/a2e-works/dencho_DIY/releases/latest",  // オフライン版(zip)の配布ページ(GitHub Releases の最新版)
-        buy: ""     // 正式版の販売ページ(noteの販売記事)のURL。販売開始日に入れる。空の間は「販売開始までお待ちください」と表示
+        buy: "https://note.com/a2e_works/n/nd6b485ac27a9"     // 正式版の販売ページ(noteの販売記事)のURL。2026-12-25 公開
       },
       idosouji: {
         demo: "https://a2e-works.github.io/id-osouji-demo/",   // デモ版。公開日に "https://a2e-works.github.io/id-osouji-demo/" を入れる(このサイトの id-osouji-demo フォルダ)
