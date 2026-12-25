@@ -2,6 +2,18 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "大掃除で捨てる前に。個人事業主の領収書は何年とっておく?カード明細があっても残す理由と、5年・7年の見分け方",
+   "url": "https://note.com/a2e_works/n/n35baed094814",
+   "date": "2026-12-24",
+   "thumb": "https://assets.st-note.com/production/uploads/images/354930870/rectangle_large_type_2_ea698dc9b713a317cb837efd3e0a192c.jpeg?width=800"
+  },
+  {
+   "title": "実家で親と一緒にやる7つ。親の判断に頼らない詐欺対策と、印刷用チェックシート",
+   "url": "https://note.com/a2e_works/n/n3af0245b9fb1",
+   "date": "2026-12-23",
+   "thumb": "https://assets.st-note.com/production/uploads/images/354704754/rectangle_large_type_2_e033941073b754abdd138ab9f3478be2.png?width=800"
+  },
+  {
    "title": "暗証番号850件、最大約377万件が漏えいの可能性。三井住友信託の件で年内にやっておく3つ",
    "url": "https://note.com/a2e_works/n/nbef6b60d8df2",
    "date": "2026-12-22",
@@ -138,18 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/na51114149d30",
    "date": "2026-12-04",
    "thumb": "https://assets.st-note.com/production/uploads/images/344719054/rectangle_large_type_2_e60bfe6e450e9fd0fe3ecce271c6ff24.jpeg?width=800"
-  },
-  {
-   "title": "使い回しのパスワード、今日で終わりにする。「IDおそうじ」で棚卸しして、KeePassXCで1つずつ新しい鍵に",
-   "url": "https://note.com/a2e_works/n/n0cc3c51017e9",
-   "date": "2026-12-03",
-   "thumb": "https://assets.st-note.com/production/uploads/images/344205091/rectangle_large_type_2_c679e3ce88b719dd89d231839494a39b.jpeg?width=800"
-  },
-  {
-   "title": "「パスワードを忘れた」を押した日が、IDを片づけるチャンス。メールが「合鍵」になっている話【親を守る視点つき】",
-   "url": "https://note.com/a2e_works/n/nd6793d367609",
-   "date": "2026-12-02",
-   "thumb": "https://assets.st-note.com/production/uploads/images/343787743/rectangle_large_type_2_4d8272caf07f6a465dfd5177689381a5.jpeg?width=800"
   }
  ]
 };
