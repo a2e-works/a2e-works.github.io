@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "銀行アプリ7つ、古いiOSは12月28日までに終了へ。「iOS 18なら大丈夫」ではない、今日やる3つ",
+   "url": "https://note.com/a2e_works/n/n5e7fd0bfd3f8",
+   "date": "2026-12-26",
+   "thumb": "https://assets.st-note.com/production/uploads/images/356030775/rectangle_large_type_2_66886637dc55487c98a9e169a0196be1.jpeg?width=800"
+  },
+  {
    "title": "銀行口座の情報まで漏れた12月。マイナポータル・ドスパラ・じゃんぱら・銀行アプリの漏えいのあとに来る「返金します」「振込先が変わりました」の偽連絡と、今日やる3つ",
    "url": "https://note.com/a2e_works/n/n6098a83ad630",
    "date": "2026-12-25",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/na3fade371426",
    "date": "2026-12-05",
    "thumb": "https://assets.st-note.com/production/uploads/images/344922132/rectangle_large_type_2_067c080675bb841140243641cbf4fc81.jpeg?width=800"
-  },
-  {
-   "title": "【リリース】IDおそうじ v1.0｜メールから、忘れていた登録を見つけて最後まで片づける（Windows・Thunderbird / Outlook）",
-   "url": "https://note.com/a2e_works/n/n3606d84b932e",
-   "date": "2026-12-05",
-   "thumb": "https://assets.st-note.com/production/uploads/images/344895372/rectangle_large_type_2_b7a0949a20aa1b89e90e53f1fb0136f5.jpeg?width=800"
   }
  ]
 };
