@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "【情報漏えい】口座・カード・本人確認書類が絡む漏えいだけ、6件に絞りました。じゃんぱら・ニッセン・射水ケーブルほか、年末に確認する3つ",
+   "url": "https://note.com/a2e_works/n/neda8e5e08875",
+   "date": "2026-12-27",
+   "thumb": "https://assets.st-note.com/production/uploads/images/356617276/rectangle_large_type_2_0f54586eacf184ba4a27f41f93d14b1d.jpeg?width=800"
+  },
+  {
    "title": "銀行アプリ7つ、古いiOSは12月28日までに終了へ。「iOS 18なら大丈夫」ではない、今日やる3つ",
    "url": "https://note.com/a2e_works/n/n5e7fd0bfd3f8",
    "date": "2026-12-26",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n8e68bbdb2b60",
    "date": "2026-12-06",
    "thumb": "https://assets.st-note.com/production/uploads/images/346243233/rectangle_large_type_2_f2d4b60cb7a643ce886a8fb291a5a22d.jpeg?width=800"
-  },
-  {
-   "title": "メールから、忘れていたIDを見つけて片づける「IDおそうじ」を公開しました。無料デモ版と製品版（v1.0）",
-   "url": "https://note.com/a2e_works/n/na3fade371426",
-   "date": "2026-12-05",
-   "thumb": "https://assets.st-note.com/production/uploads/images/344922132/rectangle_large_type_2_067c080675bb841140243641cbf4fc81.jpeg?width=800"
   }
  ]
 };
