@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "年末年始、いつも以上に万全に。計画停止と漏えい発表済みを中心に今日確認する3つ",
+   "url": "https://note.com/a2e_works/n/n477936ce2c6a",
+   "date": "2026-12-28",
+   "thumb": "https://assets.st-note.com/production/uploads/images/357225331/rectangle_large_type_2_df5407cefd59aa86061f8bcca38655af.jpeg?width=800"
+  },
+  {
    "title": "【情報漏えい】口座・カード・本人確認書類が絡む漏えいだけ、6件に絞りました。じゃんぱら・ニッセン・射水ケーブルほか、年末に確認する3つ",
    "url": "https://note.com/a2e_works/n/neda8e5e08875",
    "date": "2026-12-27",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n3ba699316a7e",
    "date": "2026-12-07",
    "thumb": "https://assets.st-note.com/production/uploads/images/346293550/rectangle_large_type_2_41ca381aeb9ca1829e277a25c1a33ebb.jpeg?width=800"
-  },
-  {
-   "title": "「2段階認証の設定を」とQRコードが届いたら、読み取らないで。クイッシングの手口と、メール公式チェッカー v0.9",
-   "url": "https://note.com/a2e_works/n/n8e68bbdb2b60",
-   "date": "2026-12-06",
-   "thumb": "https://assets.st-note.com/production/uploads/images/346243233/rectangle_large_type_2_f2d4b60cb7a643ce886a8fb291a5a22d.jpeg?width=800"
   }
  ]
 };
