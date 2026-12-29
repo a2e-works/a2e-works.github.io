@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "初めての確定申告、まず3つに分ける。申告が要る人・無申告の代償・e-Taxとマイナカード",
+   "url": "https://note.com/a2e_works/n/n0cc7ae852cea",
+   "date": "2026-12-29",
+   "thumb": "https://assets.st-note.com/production/uploads/images/357849138/rectangle_large_type_2_78874990d7fe869e95cf53002a2acfec.jpeg?width=800"
+  },
+  {
    "title": "年末年始、いつも以上に万全に。計画停止と漏えい発表済みを中心に今日確認する3つ",
    "url": "https://note.com/a2e_works/n/n477936ce2c6a",
    "date": "2026-12-28",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n1f091d3ea5f7",
    "date": "2026-12-08",
    "thumb": "https://assets.st-note.com/production/uploads/images/346564860/rectangle_large_type_2_9c0e4aa3b92e722e9e199f3efe2be2df.jpeg?width=800"
-  },
-  {
-   "title": "「免許証の様式改定」メールは偽物。名前や所属が本物でも、その場で信じない（アルカディアの漏えいと、対面のニセ警察）",
-   "url": "https://note.com/a2e_works/n/n3ba699316a7e",
-   "date": "2026-12-07",
-   "thumb": "https://assets.st-note.com/production/uploads/images/346293550/rectangle_large_type_2_41ca381aeb9ca1829e277a25c1a33ebb.jpeg?width=800"
   }
  ]
 };
