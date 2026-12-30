@@ -2,6 +2,12 @@
 window.A2E_NOTE = {
  "items": [
   {
+   "title": "年末年始に親子でできる、やさしいデジタル終活と、やってはいけないこと",
+   "url": "https://note.com/a2e_works/n/n7ac2573729e1",
+   "date": "2026-12-30",
+   "thumb": "https://assets.st-note.com/production/uploads/images/358422281/rectangle_large_type_2_9ec70f652f59cc5209a9051093051607.jpeg?width=800"
+  },
+  {
    "title": "初めての確定申告、まず3つに分ける。申告が要る人・無申告の代償・e-Taxとマイナカード",
    "url": "https://note.com/a2e_works/n/n0cc7ae852cea",
    "date": "2026-12-29",
@@ -144,12 +150,6 @@ window.A2E_NOTE = {
    "url": "https://note.com/a2e_works/n/n0b5e0cdd844a",
    "date": "2026-12-09",
    "thumb": "https://assets.st-note.com/production/uploads/images/347063604/rectangle_large_type_2_e92dca207012721e6dcbf295408a2236.jpeg?width=800"
-  },
-  {
-   "title": "帰省の前に、実家の親のスマホとIDを点検する。西武の会員286万人分の漏えいから【親を守る】",
-   "url": "https://note.com/a2e_works/n/n1f091d3ea5f7",
-   "date": "2026-12-08",
-   "thumb": "https://assets.st-note.com/production/uploads/images/346564860/rectangle_large_type_2_9c0e4aa3b92e722e9e199f3efe2be2df.jpeg?width=800"
   }
  ]
 };
